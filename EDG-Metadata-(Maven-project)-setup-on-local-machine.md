@@ -6,7 +6,7 @@
 * TOMCAT
 * POSTGRES
 
-![](Libraries\Pictures\1.jpg)
+![](Libraries\Pictures)
 
 
 
