@@ -12,6 +12,8 @@ Add Git hub repositories to the Eclipse and Import project as general project
 
 Once the project is imported you will be seeing the following folder structure
 
+![image](https://cloud.githubusercontent.com/assets/17126710/17490579/52adba8e-5d58-11e6-8dd1-543d06526501.png)
+
 
 
 
