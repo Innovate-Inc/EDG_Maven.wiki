@@ -64,9 +64,9 @@ localhost:8080/metadata/catalog/main/home.page
 
 ### Search Page
 
-Setup Lucene index and assertion in local drive (C:\lucene)
-Update gpt.xml with jndiName, and lucene and assertion paths also enable <SimpleAdapter> for authentication.
-Populate inno_collection_member table with data on Database
+* Setup Lucene index and assertion in local drive (C:\lucene)
+* Update gpt.xml with jndiName, and lucene and assertion paths also enable <SimpleAdapter> for authentication.
+* Populate inno_collection_member table with data on Database
 
 
 
