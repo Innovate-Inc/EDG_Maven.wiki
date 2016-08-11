@@ -29,6 +29,8 @@ The goal here is to convert the project in to Maven (Mavenize the project). Down
 Place all .java classes under src/main/java, all properties files under src/main/resources
 and all.jsp files under src/main/webapp etc.
 
+![image](https://cloud.githubusercontent.com/assets/17126710/17601052/24b79982-5fbb-11e6-9854-5dc809f180c1.png)
+
 
 
 
