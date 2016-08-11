@@ -31,6 +31,45 @@ and all.jsp files under src/main/webapp etc.
 
 ![image](https://cloud.githubusercontent.com/assets/17126710/17601052/24b79982-5fbb-11e6-9854-5dc809f180c1.png)
 
+Now gohead and build the project, To build on local here is the setup
+
+Right click on project ->Run As->Run Configurations . Add new configuration as follows
+
+![image](https://cloud.githubusercontent.com/assets/17126710/17601134/7a08e954-5fbb-11e6-9d78-876e008e17ac.png)
+
+Maven starts the build process. If the BUILD SUCCESS , go head and run the Tomcat server.
+In case of BUILD FAILURE clear all the compilation errors.
+
+Before running Tomcat Server make sure the metadata configuration file is placed under following path
+C:\Users\Innovate\apache-tomcat-6.0.45\conf\Catalina\localhost
+
+Here is the metadata.xml file content
+
+<!-- Context configuration file for the Geoportal Web App -->
+
+<Context docBase="metadata" path="/metadata" debug="0" reloadable="true" crossContext="true">
+    <Resource name="jdbc/gpt" auth="Container" type="javax.sql.DataSource"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://localhost:5432/postgres"
+              username="geoportal"
+              password="geoportal"
+              maxActive="20"
+              maxIdle="10"
+              maxWait="-1" />
+</Context>
+
+Now run the Tomcat server and access the following link to check the application.
+
+localhost:8080/metadata/catalog/main/home.page
+
+### Search Page
+
+
+
+
+
+
+
 
 
 
