@@ -18,6 +18,17 @@ The goal here is to convert the project in to Maven (Mavenize the project). Down
 
 ![image](https://cloud.githubusercontent.com/assets/17126710/17490666/c487d6da-5d58-11e6-8bd0-df72e39cfd89.png)
 
+## Mavenize Project
+
+* Right click on the project and go to Configure and Convert to Maven Project. It creates a POM (A Project Object Model or POM is the fundamental unit of work in Maven. It is an XML file that contains information about the project and configuration details used by Maven to build the project) file with default jars.
+* Make sure to update pom file with all dependency jars. Once jars are added right click on project and go to Maven and     click on Update Project. If you see any errors in pom.xml file clear errors before we go to next step
+* The structure of Maven project is based on below folder structure
+
+![image](https://cloud.githubusercontent.com/assets/17126710/17600999/e4e4d7ac-5fba-11e6-8a5a-0313e9bd4191.png)
+
+
+
+
 
 
 
