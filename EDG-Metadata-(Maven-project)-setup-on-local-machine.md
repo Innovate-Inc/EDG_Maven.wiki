@@ -100,13 +100,10 @@ InnoRestServlet.java
                     return;
                 }
             }
-//            String xmlUrl = request.getScheme() + "://" + request.getServerName();
+
             String xmlUrl = request.getScheme()+"://"+ request.getServerName()+":"+request.getServerPort();
             log.info("print server url:"+xmlUrl);
-            //String xmlUrl = "https://edg.epa.gov";
-            //String xmlUrl = "http://buzzard.innovateteam.com";
-            //String xmlUrl = "http://localhost:8080";
-            
+                       
 //            if (request.getServerPort()>0)
 //                xmlUrl += ":" + request.getServerPort();
 
@@ -135,7 +132,6 @@ InnoRestServlet.java
                 }
             } else {
                 xmlUrl += request.getContextPath() + "/ESRIRestServlet?" + request.getQueryString();
-//                xmlUrl +=  "/metadata/ESRIRestServlet?" + request.getQueryString();
             }
 
             log.info("InnoRestServlet xmlUrl: " + xmlUrl);
